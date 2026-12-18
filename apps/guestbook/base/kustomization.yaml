@@ -14,5 +14,10 @@ resources:
 
 images:
   - name: guestbook
+<<<<<<< HEAD
     newName: ghcr.io/EstebanLezu/guestbook-gitops
     newTag: main-5426986
+=======
+    newName: ghcr.io/estebanlezu/guestbook-gitops
+    newTag: main-dd82538
+>>>>>>> e58eae5 (jsplire)
